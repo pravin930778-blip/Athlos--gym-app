@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATHLOS - Smart Gym Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ATHLOS</h1>
+    <p>Train Smarter • Recover Faster • Achieve More</p>
+  </header>
+
+  <main>
+    <section id="profile">
+      <h2>User Profile</h2>
+      <input type="text" id="name" placeholder="Enter your name">
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <button onclick="saveProfile()">Save Profile</button>
+    </section>
+
+    <section id="workout">
+      <h2>Workout Tracker</h2>
+      <input type="text" id="exercise" placeholder="Exercise Name">
+      <input type="number" id="sets" placeholder="Sets">
+      <input type="number" id="reps" placeholder="Reps">
+      <input type="number" id="weightUsed" placeholder="Weight (kg)">
+      <button onclick="addWorkout()">Add Workout</button>
+
+      <ul id="workoutList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ATHLOS Fitness | Designed by Pravin Jadhav</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
